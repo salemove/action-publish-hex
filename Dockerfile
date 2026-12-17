@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/elixir:1.16-otp-26-alpine
+FROM public.ecr.aws/docker/library/elixir:1.20-otp-28-alpine
 
 COPY . .
 
